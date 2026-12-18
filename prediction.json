@@ -1,9 +1,9 @@
 {
   "status": "ONLINE",
-  "updated_at": "2026-12-18 08:46:57",
-  "total_draws": 3679,
+  "updated_at": "2026-12-18 15:25:07",
+  "total_draws": 3689,
   "latest": {
-    "issue": "20261218100051053",
+    "issue": "20261218100051850",
     "number": 5,
     "size": "大",
     "colours": [
@@ -12,14 +12,14 @@
     ]
   },
   "prediction": {
-    "issue": "20261218100051054",
-    "top1": 3,
+    "issue": "20261218100051851",
+    "top1": 2,
     "top2": 6,
-    "top3": 0,
-    "top1_score": 13.86,
+    "top3": 3,
+    "top1_score": 14.28,
     "size": "小",
     "colours": [
-      "green"
+      "red"
     ]
   },
   "previous_result": {
